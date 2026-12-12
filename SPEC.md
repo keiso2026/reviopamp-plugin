@@ -3,9 +3,10 @@
 Status: APPROVED by the user on 2026-12-12, all 7 decision points
 in section 7 as recommended (★). v1.0.0 source implementation
 COMPLETE and verified locally on Linux 2026-12-12 (57/57 DSP
-checks, UI capture, CPU bench - see PROGRESS.md). GitHub upload
-and Mac build NOT started; both wait for a separate user
-instruction. DAW check still required after a Mac build.
+checks, UI capture, CPU bench - see PROGRESS.md). Mac build
+SUCCEEDED on GitHub Actions 2026-12-12 (keiso2026/reviopamp-plugin,
+artifact ReviOpAmp-macOS, vtool minos Intel 10.13 / Apple Silicon
+11.0 all formats). DAW check by the user still required.
 Date: 2026-12-12
 
 ## 1. Basic Information

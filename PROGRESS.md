@@ -125,13 +125,26 @@
   labels. (Drive thumb sits near the left edge but inside the
   window; bottom strip has ~30 px spare per the budget.)
 
-### Final state
+### Final state (source phase)
 - v1.0.0 source implementation COMPLETE and verified locally
   (Linux build of VST3 / Standalone / test / capture targets,
-  57/57 checks, UI capture, CPU bench). GitHub upload NOT done
-  (repository keiso2026/reviopamp-plugin not created), Mac
-  build NOT started - both wait for a separate user
-  instruction. DAW check by the user is required after a Mac
-  build; voicing values (knee/asymmetry/residue/recovery,
-  noise scale, Comp behaviour) are first guesses to tune by
-  ear then.
+  57/57 checks, UI capture, CPU bench).
+
+## 2026-12-12 - v1.0.0 Mac build
+
+- On the user's "ビルドして" instruction, created the public
+  repository keiso2026/reviopamp-plugin via the signed-in
+  browser and uploaded the 14 source files (5 commits by
+  directory, workflow file last so Actions ran once on the
+  complete tree; final commit b29850d).
+- GitHub Actions Run #1 (macos-15-intel) SUCCEEDED in 9m 9s:
+  https://github.com/keiso2026/reviopamp-plugin/actions/runs/48964663879
+- Artifact ReviOpAmp-macOS (12.6 MB) downloaded and verified
+  locally: contains ReviOpAmp.vst3 and ReviOpAmp.component.
+- vtool minos, all formats (VST3 / AU / Standalone):
+  Intel 10.13 / Apple Silicon 11.0. No unverified values.
+- This status update (README/SPEC/PROGRESS) rides a follow-up
+  commit; the resulting latest Run is the delivery target.
+- DAW check by the user still pending; voicing values
+  (knee/asymmetry/residue/recovery, noise scale, Comp
+  behaviour) are first guesses to tune by ear then.

@@ -14,7 +14,7 @@ Formats: VST3 / AU / Standalone (JUCE 8.0.10).
 Minimum macOS: Intel 10.13 or later / Apple Silicon 11 or later
 (deployment target 10.13, verified with vtool after a Mac build).
 
-Status: v1.0.0 source implemented and verified locally on Linux (build, DSP tests, UI capture). GitHub upload and Mac build not started yet - they wait for a separate instruction. See SPEC.md and PROGRESS.md.
+Status: v1.0.0 Mac build succeeded on GitHub Actions 2026-12-12 (artifact ReviOpAmp-macOS with VST3 + AU; vtool minos Intel 10.13 / Apple Silicon 11.0, all formats). DAW check by the user still pending. See SPEC.md and PROGRESS.md.
 
 ## 手順
 
